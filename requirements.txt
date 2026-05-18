@@ -1,0 +1,21 @@
+# ML
+torch
+torchaudio
+scipy
+numpy
+pandas
+
+# computer vision
+mediapipe
+opencv-python
+
+# data loading and processing
+google-cloud-storage
+pyyaml
+tqdm
+
+# audio quality metrics
+pystoi
+pesq
+
+
