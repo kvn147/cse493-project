@@ -1,21 +1,4 @@
-# ML
-torch
-torchaudio
-scipy
-numpy
-pandas
-
-# computer vision
-mediapipe
-opencv-python
-
-# data loading and processing
-google-cloud-storage
-pyyaml
-tqdm
-
-# audio quality metrics
-pystoi
-pesq
-
-
+torch>=2.0.0
+torchaudio>=2.0.0
+datasets>=2.14.0
+huggingface_hub>=0.20.0

@@ -1,0 +1,21 @@
+{
+  "smoke_test": {
+    "samples": 64,
+    "epochs": 1,
+    "losses": [
+      49.8768
+    ]
+  },
+  "full_train": {
+    "samples": 1321,
+    "epochs": 5,
+    "losses": [
+      42.2546,
+      33.5184,
+      28.5101,
+      21.6477,
+      13.9138
+    ]
+  },
+  "relative_loss_reduction_pct": 67.07
+}
